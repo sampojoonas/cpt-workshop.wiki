@@ -1,4 +1,4 @@
-WordPressテーマは、**WordPressのフロント**として考えてもいい。
+WordPressテーマは、**WordPressのフロント**として考えてもいい。テーマがないとWordPressは何も表示しない。
 
 基本的に少なくても下記の５つのファイルが必要。`ringo`はテーマの名前
 
